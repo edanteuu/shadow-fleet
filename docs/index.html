@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shadow Fleet — Confidential Battleship on Zama FHEVM</title>
+    <script type="module" crossorigin src="./assets/index-DE2nudJy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C5z6niYh.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Shadow Fleet</h1>
+        <p class="tagline">
+          Confidential Battleship on Zama FHEVM — your fleet stays encrypted until it sinks.
+          Built for Zama Developer Program Season 5: Confidential Gaming.
+        </p>
+        <div class="wallet-row">
+          <button id="connectBtn">Connect wallet</button>
+          <span id="accountLabel">Not connected</span>
+          <span id="networkLabel"></span>
+        </div>
+        <p id="status" class="status">Connect MetaMask on Sepolia to play.</p>
+      </header>
+
+      <section id="lobby" class="card">
+        <h2>Lobby</h2>
+        <div class="row">
+          <button id="createBtn" disabled>Create new game</button>
+          <input id="joinId" type="number" min="0" placeholder="Game ID" />
+          <button id="joinBtn" disabled>Join game</button>
+          <button id="refreshBtn" disabled>Refresh</button>
+        </div>
+        <p class="hint">Games on this contract: <span id="gameCount">–</span></p>
+      </section>
+
+      <section id="game" class="card hidden">
+        <h2>Game <span id="gameIdLabel"></span> <span id="phaseLabel" class="phase"></span></h2>
+        <p id="turnLabel"></p>
+        <div class="boards">
+          <div>
+            <h3>Your fleet</h3>
+            <div id="myBoard" class="board"></div>
+            <div class="row">
+              <button id="orientBtn">Orientation: horizontal</button>
+              <button id="placeBtn" disabled>Place ship (encrypted)</button>
+            </div>
+            <p class="hint">During placement, click a cell to choose your ship's anchor. Your ship is
+              3 cells long. The anchor + orientation are encrypted in your browser — nobody,
+              not even the other player, can see them.</p>
+          </div>
+          <div>
+            <h3>Enemy waters</h3>
+            <div id="enemyBoard" class="board"></div>
+            <div class="row">
+              <button id="fireBtn" disabled>Fire encrypted shot</button>
+              <button id="finalizeBtn" disabled>Finalize win</button>
+              <button id="concedeBtn" disabled>Concede</button>
+            </div>
+            <p class="hint">Click a cell on the enemy board, then fire. Only HIT or MISS is revealed —
+              never the enemy ship's position. Sink all 3 cells, then finalize (the win is
+              verified on-chain from the KMS decryption proof).</p>
+          </div>
+        </div>
+        <h3>Battle log</h3>
+        <ul id="log"></ul>
+      </section>
+
+      <footer>
+        <p>Contract: <a id="contractLink" href="#" target="_blank" rel="noreferrer">not deployed yet</a>
+        · Sepolia · No funds at stake — free to play, gas only.</p>
+        <p>How it works: ships are <code>euint8</code> under FHE; shots are compared
+        homomorphically; HIT/MISS/SUNK are publicly decrypted; the win is finalized with a
+        KMS-signed proof verified by <code>FHE.checkSignatures</code>. Full design in
+        <code>DESIGN.md</code>.</p>
+      </footer>
+    </main>
+  </body>
+</html>
