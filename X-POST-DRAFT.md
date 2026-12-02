@@ -14,7 +14,7 @@ and tell Muse).
 I built Shadow Fleet for @zama_fhe Season 5: Confidential Gaming — Battleship where your fleet stays encrypted.
 
 On a transparent chain it ends in 3 shots. With FHEVM, only HIT or MISS is ever revealed. Live on Sepolia 👇
-[frontend URL]
+https://edanteuu.github.io/shadow-fleet/
 ```
 
 (244 characters by X counting, URL counted as 23 — fits the 280 limit.)
@@ -29,7 +29,7 @@ How Shadow Fleet works:
 • Both fleets are revealed after the game for public audit
 
 Contract: https://sepolia.etherscan.io/address/0x3317a05a27Bf0CF4cF4f89769E9Bf034BDd2F648
-Code: [GitHub repo link]
+Code: https://github.com/edanteuu/shadow-fleet
 ```
 
 ## Post 3 — reply (close)
