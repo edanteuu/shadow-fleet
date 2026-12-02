@@ -1,0 +1,43 @@
+:root {
+  --bg: #0b1220;
+  --card: #111c33;
+  --line: #24365e;
+  --text: #e6edf7;
+  --muted: #93a5c4;
+  --accent: #5aa2ff;
+  --ship: #2fbf71;
+  --hit: #ff5d5d;
+  --miss: #8a97ad;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { margin: 0 0 4px; font-size: 2rem; }
+.tagline { color: var(--muted); margin: 0 0 16px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-top: 16px; }
+.hidden { display: none; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+button { background: var(--accent); color: #06101f; border: 0; border-radius: 8px; padding: 9px 14px; font-weight: 650; cursor: pointer; }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+button.secondary { background: transparent; color: var(--text); border: 1px solid var(--line); }
+input { background: #0b1220; color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; width: 120px; }
+.status { background: #0e1a30; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.phase { font-size: 0.85rem; color: var(--muted); }
+.hint { color: var(--muted); font-size: 0.9rem; }
+.boards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 720px) { .boards { grid-template-columns: 1fr; } }
+.board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; max-width: 340px; }
+.cell { aspect-ratio: 1; border: 1px solid var(--line); border-radius: 6px; background: #0e1a30; color: var(--text); font-size: 1.1rem; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
+.cell:hover { border-color: var(--accent); }
+.cell.selected { outline: 2px solid var(--accent); }
+.cell.ship { background: var(--ship); color: #04150b; }
+.cell.damaged { background: var(--ship); color: #fff; box-shadow: inset 0 0 0 3px var(--hit); }
+.cell.hit { background: var(--hit); color: #fff; }
+.cell.miss { background: #1a2438; color: var(--miss); }
+.cell:disabled { cursor: default; }
+#log { list-style: none; padding: 0; max-height: 220px; overflow: auto; }
+#log li { padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+a { color: var(--accent); }
+code { background: #0e1a30; padding: 1px 5px; border-radius: 4px; }
+footer { color: var(--muted); font-size: 0.9rem; margin-top: 24px; }
+.wallet-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
