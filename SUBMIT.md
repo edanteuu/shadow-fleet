@@ -24,7 +24,8 @@ Deadline: **14 Dec 2026 23:59 AOE = 15 Dec 2026 18:59 WIB**.
       deployed contract (Game 0 finished, winner = player 2), 1 passing in 17m
       (`npx hardhat test --network sepolia test/ShadowFleetSepolia.ts`)
 - [x] CONTRACT_ADDRESS set in frontend/src/config.ts + frontend rebuilt
-      (dist/ ready; static hosting via GitHub Pages after repo creation)
+      (GitHub Pages live 2 Dec 2026: https://edanteuu.github.io/shadow-fleet/,
+      repo https://github.com/edanteuu/shadow-fleet)
 - [ ] 3-minute video pitch recorded by user (real face/voice — see VIDEO-SCRIPT.md);
       Muse uploads to YouTube URSA after recording
 - [ ] X post published by Muse directly (draft: X-POST-DRAFT.md; fill links
@@ -38,8 +39,8 @@ Deadline: **14 Dec 2026 23:59 AOE = 15 Dec 2026 18:59 WIB**.
   encrypted, only HIT/MISS is revealed, wins are KMS-verified on-chain.
 - Contract (Sepolia): **0x3317a05a27Bf0CF4cF4f89769E9Bf034BDd2F648**
   (https://sepolia.etherscan.io/address/0x3317a05a27Bf0CF4cF4f89769E9Bf034BDd2F648)
-- Frontend URL: _TBD_
-- GitHub repo: _TBD (create after deploy; respect the 1-repo-per-2–3h pacing rule)_
+- Frontend URL: https://edanteuu.github.io/shadow-fleet/
+- GitHub repo: https://github.com/edanteuu/shadow-fleet
 - Demo video (3 min, real person): _TBD — user records_
 - X post: _TBD — Muse posts directly after Pages live_
 - Team: solo — @URSAprotocol
